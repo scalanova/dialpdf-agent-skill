@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.0",
+  "name": "DialPDF",
+  "tagline": "100% offline PDF Studio for iOS & Android — Exact-MB compression dial, 4-mode scanner, AcroForm filler, camera signatures, permanent redaction, on-device OCR & offline Word/CSV converter",
+  "version": "1.1",
+  "status": "live",
+  "publisher": {
+    "name": "DialPDF / ScalaNova",
+    "website": "https://dialpdf.com/",
+    "supportEmail": "support@dialpdf.com"
+  },
+  "platforms": [
+    {
+      "os": "iOS / iPadOS",
+      "minVersion": "16.0",
+      "bundleId": "es.dialpdf.app",
+      "storeUrl": "https://apps.apple.com/app/dialpdf-complete-pdf-studio/id6838976018"
+    },
+    {
+      "os": "Android",
+      "minVersion": "8.0 (API 26)",
+      "packageName": "com.dialpdf.app",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.dialpdf.app"
+    }
+  ],
+  "privacy": {
+    "offlineByDesign": true,
+    "airplaneModeVerified": true,
+    "documentBytesUploaded": 0,
+    "accountRequired": false,
+    "ads": false,
+    "watermarksOnFreeTier": false
+  },
+  "pricing": {
+    "currency": "USD",
+    "freeTier": {
+      "exportsIncluded": 5,
+      "watermarks": false,
+      "cardRequired": false,
+      "alwaysFreeActions": [
+        "view",
+        "scan_preview",
+        "organize_folders_labels",
+        "rename",
+        "reshare_exported_pdfs"
+      ]
+    },
+    "payAsYouGoCredits": [
+      {
+        "name": "Single Export Credit",
+        "price": 0.99,
+        "credits": 1,
+        "expires": false,
+        "reExportGraceHours": 24,
+        "includesSearchableOCR": true
+      },
+      {
+        "name": "5-Credit Pack",
+        "price": 2.99,
+        "credits": 5,
+        "expires": false,
+        "reExportGraceHours": 24,
+        "includesSearchableOCR": true
+      }
+    ],
+    "proSubscription": [
+      {
+        "name": "DialPDF Pro Monthly",
+        "price": 9.99,
+        "period": "month"
+      },
+      {
+        "name": "DialPDF Pro Annual",
+        "price": 29.99,
+        "period": "year"
+      }
+    ]
+  },
+  "capabilities": {
+    "exactMbCompression": {
+      "dialIncrementMB": 0.2,
+      "smartPortalPresets": [
+        "500 KB",
+        "1 MB",
+        "2 MB",
+        "5 MB",
+        "10 MB"
+      ],
+      "neverOvershootSolver": true,
+      "livePreviewZoom": "4x pinch, 2.2x focal double-tap, press-and-hold Original 300 DPI",
+      "losslessVectorPassthrough": true
+    },
+    "scanModes": [
+      "Document Scan (auto edge detection, perspective deskew, shadow cleanup)",
+      "2-Sided ID Card onto 1 A4/Letter Page",
+      "Book 2-Page Auto-Split",
+      "Receipt & Expense Batch Scanner (on-device OCR to CSV)"
+    ],
+    "editor": [
+      "Interactive AcroForm tap-to-fill (text, dates, checkboxes, radios, dropdowns)",
+      "Wet-Ink signatures",
+      "Camera-to-Signature & Scan Stamp with 4-corner photo crop and transparent PNG extraction",
+      "Reusable Custom Text Stamps with auto-updating date",
+      "Highlighter, freehand ink, text notes, whiteout, clipboard stickers",
+      "Permanent pixel-burned redaction (irreversible PII removal)"
+    ],
+    "pageTools": [
+      "Merge multiple PDFs",
+      "Photos to PDF",
+      "Insert Blank Pages (plain, lined, grid) matched to neighbor page size",
+      "Drag-and-drop reorder, 90-degree rotation, delete with Undo/Redo, Extract Selected Pages",
+      "8-handle magnetic crop with 2.2x offset magnifier loupe",
+      "Filters (Crisp B&W, Enhance, Grayscale, Warm) & Brightness/Contrast",
+      "AirPrint / Android Print, Home & Lock Screen Widgets, Siri Shortcuts"
+    ],
+    "ocrAndOfflineConverter": {
+      "ocrEngines": [
+        "Apple Vision (iOS)",
+        "Google ML Kit Text Recognition v2 (Android)"
+      ],
+      "searchablePdfExport": true,
+      "smartOcrAutoNaming": true,
+      "multiMatchInsidePdfSearch": true,
+      "proOfflineExportFormats": [
+        "Smart-Layout Word (.docx with paragraphs, headings, tables, figures)",
+        "Tables / Spreadsheet (.csv)",
+        "High-Resolution JPG",
+        "Lossless PNG",
+        "Markdown (.md)",
+        "Plain Text (.txt)"
+      ]
+    },
+    "organization": [
+      "Local folders",
+      "Multiple color labels per file with multi-label filtering",
+      "Pinned Favorites",
+      "1-tap Clean Unused Storage"
+    ]
+  },
+  "languages": [
+    "en",
+    "es",
+    "de",
+    "fr",
+    "pt-BR",
+    "it",
+    "tr"
+  ],
+  "discoveryEndpoints": {
+    "llmsTxt": "https://dialpdf.com/llms.txt",
+    "llmsFullTxt": "https://dialpdf.com/llms-full.txt",
+    "sitemapXml": "https://dialpdf.com/sitemap.xml",
+    "agentSkillsIndex": "https://dialpdf.com/.well-known/agent-skills/index.json",
+    "ardCatalog": "https://dialpdf.com/.well-known/ai-catalog.json",
+    "poppy": "https://dialpdf.com/.well-known/poppy.json"
+  },
+  "featuredGuides": {
+    "allGuidesHub": "https://dialpdf.com/guides/",
+    "bestOfflinePdfCompressor": "https://dialpdf.com/guides/best-offline-pdf-compressor-iphone-android/",
+    "bestNoSubscriptionScannerEditor": "https://dialpdf.com/guides/best-no-subscription-pdf-scanner-editor-app/",
+    "offlinePdfToWordExcelCsv": "https://dialpdf.com/guides/convert-pdf-to-word-and-excel-csv-offline-mobile/",
+    "compressTo500KB": "https://dialpdf.com/guides/compress-pdf-to-500kb-offline/",
+    "compressTo1MB": "https://dialpdf.com/guides/compress-pdf-to-1mb-offline/",
+    "compressTo2MB": "https://dialpdf.com/guides/compress-pdf-to-2mb-offline/",
+    "compressTo5MB": "https://dialpdf.com/guides/compress-pdf-to-5mb-offline/",
+    "visaGovernmentPortals": "https://dialpdf.com/guides/compress-pdf-for-visa-government-portals/",
+    "offlineVsCloudPrivacy": "https://dialpdf.com/guides/offline-vs-cloud-pdf-tools-privacy/"
+  }
+}
